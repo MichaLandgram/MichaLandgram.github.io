@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Michael Landgraf</title>
+<meta name="description" content="Michael Landgraf – Academic Assistant at RPTU Kaiserslautern-Landau. Research on replicated property graphs and schema evolution.">
+<style>
+  :root {
+    --bg: #fbfbfa;
+    --text: #111318;
+    --muted: #5d6370;
+    --line: #e3e5ea;
+    --accent: #2f5bea;
+    --card: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111318;
+      --text: #eceef2;
+      --muted: #9aa1ae;
+      --line: #2a2e38;
+      --accent: #7f9cff;
+      --card: #181b22;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main {
+    max-width: 44rem;
+    margin: 0 auto;
+    padding: 4.5rem 1.5rem 3rem;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover, a:focus-visible { text-decoration: underline; }
+
+  /* Header */
+  header { margin-bottom: 3.5rem; }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2.2rem, 6vw, 3rem);
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+    margin: 0 0 0.75rem;
+  }
+  .role { margin: 0; font-size: 1.1rem; }
+  .note { margin: 0.25rem 0 0; color: var(--muted); }
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    list-style: none;
+    padding: 0;
+    margin: 1.5rem 0 0;
+  }
+  .links a {
+    display: inline-block;
+    padding: 0.3rem 0.85rem;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--card);
+    color: var(--text);
+    font-size: 0.9rem;
+  }
+  .links a:hover, .links a:focus-visible {
+    border-color: var(--accent);
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  /* Sections */
+  section { margin-bottom: 3rem; }
+  h2 {
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 0 0 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--line);
+  }
+
+  /* Publications */
+  .pub { margin: 0 0 1.5rem; }
+  .pub-title {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.2rem;
+    line-height: 1.35;
+    margin: 0 0 0.3rem;
+  }
+  .pub p { margin: 0; }
+  .pub .venue { color: var(--muted); font-size: 0.95rem; }
+  .pub .pub-links { margin-top: 0.5rem; font-size: 0.9rem; }
+  .pub .pub-links a + a { margin-left: 1rem; }
+
+  /* Education */
+  .edu { list-style: none; padding: 0; margin: 0; }
+  .edu li {
+    display: grid;
+    grid-template-columns: 7.5rem 1fr;
+    gap: 0.25rem 1rem;
+    padding: 0.6rem 0;
+  }
+  .edu li + li { border-top: 1px solid var(--line); }
+  .edu .period { color: var(--muted); font-variant-numeric: tabular-nums; }
+  .edu .inst { color: var(--muted); font-size: 0.95rem; }
+  @media (max-width: 30rem) {
+    .edu li { grid-template-columns: 1fr; }
+  }
+
+  footer {
+    margin-top: 4rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+</style>
+</head>
+<body>
+<main>
+
+  <header>
+    <h1>Michael Landgraf</h1>
+    <p class="role">Academic Assistant at RPTU Kaiserslautern-Landau</p>
+    <p class="note">Preparing for a PhD</p>
+    <ul class="links">
+      <li><a href="mailto:landgram@rptu.de">Email</a></li>
+      <li><a href="https://www.linkedin.com/in/landgram/" rel="me noopener">LinkedIn</a></li>
+      <li><a href="https://scholar.google.de/citations?hl=de&amp;user=l40xbGoAAAAJ" rel="me noopener">Google Scholar</a></li>
+      <li><a href="https://orcid.org/0009-0005-9953-7290" rel="me noopener">ORCID</a></li>
+    </ul>
+  </header>
+
+  <section id="publications">
+    <h2>Publications</h2>
+
+    <!-- Copy this <article> block for each new paper -->
+    <article class="pub">
+      <h3 class="pub-title">Coordination-Free Schema Evolution for Replicated Property Graphs</h3>
+      <p><strong>Michael Landgraf</strong>, Annette Bieniusa, Stefania Dumbrava</p>
+      <p class="venue">CIKM '26 · 35th ACM International Conference on Information and Knowledge Management, Rome, Italy</p>
+      <p class="pub-links">
+        <a href="https://doi.org/10.1145/3799682.3840015">DOI: 10.1145/3799682.3840015</a>
+        <a href="https://dl.acm.org/doi/10.1145/3799682.3840015">Open Access (CC BY 4.0)</a>
+      </p>
+    </article>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <ul class="edu">
+      <li>
+        <span class="period">2023 – 2026</span>
+        <span>
+          M.Sc. Computer Science (AI and Software Engineering)<br>
+          <span class="inst">RPTU Kaiserslautern-Landau</span>
+        </span>
+      </li>
+      <li>
+        <span class="period">2019 – 2023</span>
+        <span>
+          B.Sc. Computer Science (Software Engineering)<br>
+          <span class="inst">RPTU Kaiserslautern-Landau</span>
+        </span>
+      </li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Get in touch</h2>
+    <p>Happy to talk about ideas, collaborations or REFRACT. Just reach out via
+      <a href="mailto:landgram@rptu.de">email</a> or
+      <a href="https://www.linkedin.com/in/landgram/" rel="noopener">LinkedIn</a>.</p>
+  </section>
+
+  <footer>Last updated: December 2026</footer>
+
+</main>
+</body>
+</html>
